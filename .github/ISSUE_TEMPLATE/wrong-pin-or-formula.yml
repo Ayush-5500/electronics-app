@@ -1,0 +1,12 @@
+name: Wrong pin, formula or answer
+description: Something in the app does not match the datasheet or textbook
+labels: [data]
+body:
+  - type: input
+    attributes: { label: Which page and which pin or formula?, placeholder: "Arduino Nano, pin A7" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What does the app say, and what is correct? }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Link to the datasheet or source }

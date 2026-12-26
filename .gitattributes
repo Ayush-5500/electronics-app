@@ -1,0 +1,5 @@
+* text=auto
+*.woff binary
+*.png binary
+*.webp binary
+docs/index.html linguist-generated=true
