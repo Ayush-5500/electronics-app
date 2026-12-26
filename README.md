@@ -56,7 +56,8 @@ Every version is on the [Releases page](https://github.com/Ayush-5500/electronic
 
 - The calculators, unit conversions and logic tools are covered by automatic tests, which run on every change.
 - Pins were checked against the makers' documents for the ESP32 (30 and 38 pin), ESP32-S3, ESP32-C6, the NodeMCU pin order, and the Arduino Uno, Mega and Leonardo pin functions.
-- The other boards, **including the Raspberry Pi and Arduino Nano**, come from public pin lists. Clones can differ too.
+- The other boards, **including the Raspberry Pi and Arduino Nano**, were compared with public pin data (Wokwi and KiCad), not the makers' own documents. Clones can differ too.
+- Not every value in the reference tables was checked against a source.
 
 **Check the datasheet before you power anything expensive.** Found a mistake? [Report it](https://github.com/Ayush-5500/electronics-app/issues/new/choose).
 
@@ -111,6 +112,7 @@ node tests/ui.js touch   # real touches and swipes (also: slide, intro, refs)
 
 - Built by [Ayush](https://github.com/Ayush-5500) with the help of Claude, an AI assistant.
 - Font: [Barlow](https://github.com/jpt/barlow), SIL Open Font License 1.1 ([licence](src/FONT-LICENSE.txt)).
+- Pin data compared with [Wokwi](https://github.com/wokwi/wokwi-elements) and the [KiCad libraries](https://gitlab.com/kicad/libraries).
 - Code: [MIT](LICENSE).
 
 Arduino, ESP32, Raspberry Pi and other names belong to their owners. This app is not connected to them.
