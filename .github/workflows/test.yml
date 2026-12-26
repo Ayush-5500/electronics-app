@@ -11,6 +11,7 @@ jobs:
         with: { node-version: 22 }
       - run: node build.js
       - run: node tests/calc.js
+      - run: node tests/graphs.js
       - run: node tests/ref.js
       - run: node tests/digital.js
       - run: node tests/boards.js

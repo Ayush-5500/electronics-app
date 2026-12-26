@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1 (26 December 2026)
+- Graphs at the bottom of all 120 calculators, 253 in total. They use the numbers you type, with a dot at your answer and marks for points such as cutoff and resonance.
+- Each graph is checked by reading the finished drawing back into numbers, and key points are compared with textbook values.
+- Changed: the MOSFET calculator now includes λ in the triode region too, so the current no longer jumps where saturation begins. Nothing changes if λ is empty.
+
 ## 2.0 (22 December 2026)
 - New 2-second opening: a 3D card that flips from a resistor to a circuit board and back. Tap to skip. It stays off when Android's animations are turned off.
 - Reference page order: ESP32, Arduino (Uno and Nano in one page), Raspberry Pi, all boards, chips and transistors.

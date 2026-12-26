@@ -11,7 +11,7 @@
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 ![Android 8+](https://img.shields.io/badge/Android-8%2B-3ddc84)
 
-### [⬇ Download the APK](https://github.com/Ayush-5500/electronics-app/releases/latest/download/Electronics_v2.0.apk) &nbsp;·&nbsp; [▶ Try it in your browser](https://ayush-5500.github.io/electronics-app/)
+### [⬇ Download the APK](https://github.com/Ayush-5500/electronics-app/releases/latest/download/Electronics_v2.1.apk) &nbsp;·&nbsp; [▶ Try it in your browser](https://ayush-5500.github.io/electronics-app/)
 
 No ads · No account · No internet permission · Under 200 KB
 
@@ -26,15 +26,17 @@ No ads · No account · No internet permission · Under 200 KB
 | <img src="screenshots/02-colour.png" width="200" alt="Resistor colour code page"> | <img src="screenshots/10-esp30.png" width="200" alt="ESP32 30 pin board"> | <img src="screenshots/11-nanopin.png" width="200" alt="Details of the 3V3 pin on an Arduino Nano"> | <img src="screenshots/04-ohm.png" width="200" alt="Ohm's law calculator with a heat warning"> |
 | **RC filter** | **K-map** | **Formulas** | **Light mode** |
 | <img src="screenshots/06-filter.png" width="200" alt="Filter calculator with a graph"> | <img src="screenshots/08-kmap.png" width="200" alt="Karnaugh map simplifier"> | <img src="screenshots/13-forms.png" width="200" alt="Formula sheet"> | <img src="screenshots/16-lightparts.png" width="200" alt="Parts page in light mode"> |
+| **V = I × R, graphed** | **Resonance** | **555 waveforms** | **Bit error rate** |
+| <img src="screenshots/17-graph-ohm.png" width="200" alt="Voltage against current for a 470 ohm resistor"> | <img src="screenshots/18-graph-resonance.png" width="200" alt="Resonance curve with the bandwidth marked"> | <img src="screenshots/19-graph-555.png" width="200" alt="Capacitor and output voltage of a 555 timer"> | <img src="screenshots/20-graph-ber.png" width="200" alt="Bit error rate of three modulation types"> |
 
-[See all 16 screenshots](screenshots/)
+[See all 20 screenshots](screenshots/)
 
 ## What is inside
 
 | Tab | What you get |
 |---|---|
 | **Parts** | Resistor colour code (4, 5 and 6 band, both directions), SMD resistor codes, capacitor codes, nearest standard value |
-| **Circuits** | 120 calculators, sorted by year 1 to 4: Ohm's law, dividers, 555 timers, filters, op-amps, transistors, power supplies, communication, antennas and more, plus a scientific calculator |
+| **Circuits** | 120 calculators, sorted by year 1 to 4: Ohm's law, dividers, 555 timers, filters, op-amps, transistors, power supplies, communication, antennas and more, plus a scientific calculator. Every calculator has graphs drawn from your own numbers, with a dot at your answer |
 | **Digital** | Number converter, logic gates, K-map simplifier (2 to 4 letters), truth tables, flip-flops, binary adder, Gray/BCD codes, Hamming code, floating point, 7-segment display |
 | **Reference** | 19 boards and 30 chips where every pin can be tapped, 227 formulas, 29 types of unit conversion, 17 tables |
 | **History** | Your saved calculations. Tap one to open it again with the same numbers |
@@ -78,7 +80,7 @@ node build.js        # makes dist/electronics.html and the browser demo in docs/
 mkdir key
 keytool -genkeypair -keystore key\electronics.jks -alias electronics -keyalg RSA -keysize 2048 -validity 10000
 
-.\android\build.ps1 -VersionCode 4 -VersionName "2.0"
+.\android\build.ps1 -VersionCode 5 -VersionName "2.1"
 ```
 
 If your JDK or SDK is somewhere else, add `-Jdk "...\bin"` and `-Sdk "..."`. An APK signed with your key cannot update the one from this page: uninstall that one first.
@@ -90,6 +92,7 @@ node tests/calc.js       # formulas, units and tables
 node tests/digital.js    # logic simplifier
 node tests/boards.js     # every pin has details
 node tests/ref.js
+node tests/graphs.js     # reads every graph back into numbers and checks it
 node tests/extreme.js    # very large, very small and empty numbers
 node tests/ui.js pages   # opens every page in Chrome (Windows)
 node tests/ui.js touch   # real touches and swipes (also: slide, intro, refs)
@@ -101,6 +104,7 @@ node tests/ui.js touch   # real touches and swipes (also: slide, intro, refs)
 |---|---|
 | `src/ui.js`, `src/style.css` | Screens, animations and the look |
 | `src/calc.js` | Circuit calculators |
+| `src/graphs.js` | The graphs under each calculator |
 | `src/boards.js` | Boards, chips and pin details |
 | `src/ref.js` | Formulas, units and tables |
 | `src/digital.js`, `src/core.js` | Logic tools and number handling |
