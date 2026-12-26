@@ -1,7 +1,7 @@
 // Turn on the on-screen keyboard first: adb -s emulator-5580 shell settings put secure show_ime_with_hard_keyboard 1
 // node tests/phone.js <picture folder>  The real APK on the virtual phone "pctest" (port 5580), never on a real phone.
 const { execFileSync } = require('child_process'), fs = require('fs'), path = require('path'), assert = require('assert')
-const ADB = process.env.USERPROFILE + '/Android/Sdk/platform-tools/adb.exe', PKG = 'app.electronics', APK = path.join(__dirname, '../dist/Electronics_v2.1.apk'), wait = ms => new Promise(r => setTimeout(r, ms)), out = process.argv[2]
+const ADB = process.env.USERPROFILE + '/Android/Sdk/platform-tools/adb.exe', PKG = 'app.electronics', APK = path.join(__dirname, '../dist/Electronics_v3.0.apk'), wait = ms => new Promise(r => setTimeout(r, ms)), out = process.argv[2]
 const adb = (...a) => execFileSync(ADB, ['-s', 'emulator-5580', ...a], { maxBuffer: 1e8 }), sh = c => { try { return adb('shell', c).toString().trim() } catch (e) { return String(e.stdout || '').trim() } }
 const open = () => sh(`am start -W -n ${PKG}/.MainActivity`), pid = () => sh('pidof ' + PKG).split(' ')[0], shot = n => fs.writeFileSync(path.join(out, 'phone-' + n + '.png'), adb('exec-out', 'screencap', '-p'))
 async function page() { // the virtual phone lets a test look inside the page

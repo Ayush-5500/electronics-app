@@ -11,7 +11,7 @@
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 ![Android 8+](https://img.shields.io/badge/Android-8%2B-3ddc84)
 
-### [⬇ Download the APK](https://github.com/Ayush-5500/electronics-app/releases/latest/download/Electronics_v2.1.apk) &nbsp;·&nbsp; [▶ Try it in your browser](https://ayush-5500.github.io/electronics-app/)
+### [⬇ Download the APK](https://github.com/Ayush-5500/electronics-app/releases/latest/download/Electronics_v3.0.apk) &nbsp;·&nbsp; [▶ Try it in your browser](https://ayush-5500.github.io/electronics-app/)
 
 No ads · No account · No internet permission · Under 200 KB
 
@@ -80,7 +80,7 @@ node build.js        # makes dist/electronics.html and the browser demo in docs/
 mkdir key
 keytool -genkeypair -keystore key\electronics.jks -alias electronics -keyalg RSA -keysize 2048 -validity 10000
 
-.\android\build.ps1 -VersionCode 5 -VersionName "2.1"
+.\android\build.ps1 -VersionCode 6 -VersionName "3.0"
 ```
 
 If your JDK or SDK is somewhere else, add `-Jdk "...\bin"` and `-Sdk "..."`. An APK signed with your key cannot update the one from this page: uninstall that one first.

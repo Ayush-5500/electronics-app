@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0 (26 December 2026)
+- Fixed: labels beside the pins on the board pages no longer end in "...". Long ones go onto a second line.
+- Fixed: on the Raspberry Pi Pico, the ADC_VREF tag now says VREF so its label fits. The full name is still on the board and in the pin details.
+- New: a note under the Arduino Uno about the four pins above 13 (SCL, SDA, AREF and GND), and why some older boards and clones leave SCL and SDA out.
+
 ## 2.1 (26 December 2026)
 - Graphs at the bottom of all 120 calculators, 253 in total. They use the numbers you type, with a dot at your answer and marks for points such as cutoff and resonance.
 - Each graph is checked by reading the finished drawing back into numbers, and key points are compared with textbook values.
